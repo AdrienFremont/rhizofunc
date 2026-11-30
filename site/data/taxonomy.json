@@ -1,0 +1,191 @@
+{
+ "version": "v4",
+ "level_1": [
+  {
+   "name": "Nutrient acquisition & cycling",
+   "order": 1,
+   "children": [
+    {
+     "name": "Phosphate solubilization",
+     "description": "release from mineral surfaces via ligand exchange and metal chelation"
+    },
+    {
+     "name": "Biological nitrification or denitrification modulation",
+     "description": "suppression or stimulation of nitrification and or denitrification"
+    },
+    {
+     "name": "Mineral weathering for nutrient release",
+     "description": "dissolution of silicate and carbonate minerals"
+    },
+    {
+     "name": "Micronutrient mobilization",
+     "description": "chelation, reduction and solubilization for uptake - micronutrients are: iron, calcium, manganese, magnesium, zinc, copper, boron, molybdenum, chlorine, and nickel - also include beneficial non-essential elements such as lanthanides"
+    },
+    {
+     "name": "Phytosiderophore-mediated micronutrient acquisition",
+     "description": "Strategy II Fe and Zn uptake in grasses"
+    },
+    {
+     "name": "Associative nitrogen fixation stimulation",
+     "description": "stimulation of free-living or associative diazotroph colonization and activity, increasing non-symbiotic nitrogen inputs; distinct from nodule-forming symbiosis signaling"
+    }
+   ]
+  },
+  {
+   "name": "Microbial interactions",
+   "order": 2,
+   "children": [
+    {
+     "name": "Symbiotic recognition & recruitment",
+     "description": "mycorrhizal and rhizobial partner signaling"
+    },
+    {
+     "name": "Quorum-sensing modulation",
+     "description": "interference with bacterial cell-cell communication"
+    },
+    {
+     "name": "Biofilm-inducing signaling",
+     "description": "triggers of microbial biofilm assembly on roots"
+    },
+    {
+     "name": "Phytohormone signaling",
+     "description": "hormone or precursor release"
+    },
+    {
+     "name": "Chemotaxis-based microbial attraction",
+     "description": "active guidance of motile microbes to roots"
+    },
+    {
+     "name": "Growth substrate-driven community selection",
+     "description": "release of primary metabolites (sugars, amino acids, nucleosides, vitamins) acting as carbon/nitrogen growth substrates or selective growth factors, restructuring community composition through differential growth rather than directed chemotaxis or single-target signaling; assessed as a shift in community composition - where the documented effect is on native SOM mineralization rate instead, see Rhizosphere priming of soil organic matter"
+    },
+    {
+     "name": "Spore germination and colonization triggering",
+     "description": "binding of microbial germination receptors by exuded amino acids or small metabolites, triggering spore germination and subsequent root colonization"
+    },
+    {
+     "name": "Disease-suppressive microbiome priming",
+     "description": "selective enrichment of beneficial taxa or exclusion of pathogenic taxa, conferring disease resistance indirectly via microbiome restructuring rather than direct antimicrobial action"
+    },
+    {
+     "name": "Stress-protective microbiome priming",
+     "description": "selective enrichment of stress-protective taxa under salinity, drought or pollutant stress, improving host stress tolerance indirectly via microbiome composition rather than by direct osmoprotection or chelation"
+    }
+   ]
+  },
+  {
+   "name": "Biotic stress response",
+   "order": 3,
+   "children": [
+    {
+     "name": "Direct pathogen inhibition",
+     "description": "antimicrobial activity against soilborne pathogens"
+    },
+    {
+     "name": "Direct root herbivore deterrence",
+     "description": "repellence and intoxication of root-feeding invertebrates"
+    },
+    {
+     "name": "Allelopathy",
+     "description": "chemical inhibition of competing plants"
+    },
+    {
+     "name": "Parasitic plant interaction",
+     "description": "chemical interactions with root-parasitic plants, including germination cues, haustorium-inducing factors, and developmental inhibitors"
+    }
+   ]
+  },
+  {
+   "name": "Abiotic stress response",
+   "order": 4,
+   "children": [
+    {
+     "name": "Acidity and low-pH tolerance",
+     "description": "rhizosphere buffering under acid stress"
+    },
+    {
+     "name": "Facilitation of organic pollutant degradation",
+     "description": "support for microbial degradation"
+    },
+    {
+     "name": "Nutrient deficiency-induced response",
+     "description": "upregulated under nutrient limitation, mechanism uncharacterized"
+    },
+    {
+     "name": "Osmoprotection",
+     "description": "metabolites released under water limitation, high salinity"
+    },
+    {
+     "name": "Heat/Cold-induced response",
+     "description": "upregulated under extreme temperatures"
+    },
+    {
+     "name": "Drought-induced response",
+     "description": "upregulated under water limitation, other than osmoprotection"
+    }
+   ]
+  },
+  {
+   "name": "Carbon transformation",
+   "order": 5,
+   "children": [
+    {
+     "name": "Rhizosphere priming of soil organic matter",
+     "description": "stimulation of native SOM mineralization"
+    },
+    {
+     "name": "Carbon stabilization",
+     "description": "mineral-associated organic matter formation, inducer of high carbon-use efficiency and microbial biomass buildup"
+    },
+    {
+     "name": "Thermodynamically stable carbon contribution",
+     "description": "high-NOSC direct stabilization pathway"
+    },
+    {
+     "name": "Methane emissions modulation",
+     "description": "balance between methanogen and methanotroph activity"
+    }
+   ]
+  },
+  {
+   "name": "Soil structure modification",
+   "order": 6,
+   "children": [
+    {
+     "name": "Rhizosphere surface tension modification",
+     "description": "surfactant and wetting-agent activity"
+    },
+    {
+     "name": "Soil aggregation and rhizosheath formation",
+     "description": "cohesion of soil particles around roots by root-secreted mucilage and biofilms"
+    },
+    {
+     "name": "Mechanical lubrication of root penetration",
+     "description": "friction reduction at the root tip"
+    },
+    {
+     "name": "Rhizosphere water retention and hydraulics",
+     "description": "hydrogel-based water dynamics"
+    }
+   ]
+  },
+  {
+   "name": "Toxic element biogeochemistry",
+   "order": 7,
+   "children": [
+    {
+     "name": "Toxic element detoxification",
+     "description": "chelation, precipitation, or sequestration of non-essential or toxic elements, reducing plant exposure"
+    },
+    {
+     "name": "Toxic element mobilization for phytoextraction",
+     "description": "solubilization of contaminants for plant uptake in remediation contexts"
+    },
+    {
+     "name": "Toxic element speciation",
+     "description": "oxidation-state and coordination changes affecting bioavailability or toxicity"
+    }
+   ]
+  }
+ ]
+}

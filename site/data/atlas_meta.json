@@ -1,0 +1,35 @@
+{
+ "release": "v1",
+ "generated": "2026-11-30",
+ "n_compounds": 1771,
+ "n_with_function": 436,
+ "n_assessed_no_function": 1335,
+ "taxonomy_version": "v4",
+ "model": "anthropic/claude-sonnet (CBORG)",
+ "dataset": "2023_HYCV (RP_pos, HILIC_neg)",
+ "datasets": [
+  {
+   "id": "2023_HYCV",
+   "description": "Cover-crop rhizosphere exudates, 8 species x 2 timepoints",
+   "modes": [
+    "RP_pos",
+    "HILIC_neg"
+   ],
+   "compartment": "Rhizosphere",
+   "species": [
+    "Pisum sativum",
+    "Trifolium incarnatum",
+    "Brassica napus",
+    "Sinapis alba",
+    "Triticum aestivum",
+    "Secale cereale",
+    "Sorghum bicolor x S. bicolor var. sudanense",
+    "Setaria italica"
+   ]
+  }
+ ],
+ "n_evidence_links": 4623,
+ "n_papers": 2419,
+ "n_full_text_papers": 749,
+ "n_compounds_with_evidence": 774
+}

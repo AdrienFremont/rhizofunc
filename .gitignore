@@ -1,0 +1,33 @@
+# ── Never commit: publisher content ────────────────────────────────────────
+# The context library holds full texts of reviews (incl. Elsevier content
+# retrieved under an LBNL entitlement). It is read from the pipeline in place.
+generic_review_corpus.json
+context_library/
+
+# Caches contain retrieved abstracts and full text.
+**/evidence_cache.json
+**/openalex_cache.json
+**/synonym_cache.json
+
+# Whole batch-run output tree: logs, checkpoints, caches, raw evidence tables.
+classifier/0-Results/
+
+# ── Never commit: secrets ──────────────────────────────────────────────────
+.env
+*.key
+.run_pid
+
+# ── Working files ──────────────────────────────────────────────────────────
+data/queue_batch.csv
+data/queue_batch_manifest.csv
+*.out
+*.log
+
+# ── OS / editor / Python noise ─────────────────────────────────────────────
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/

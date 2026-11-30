@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.217 -1.961 31.379 31.379">
+  <!-- RhizoFunc mark: the geometry of logo-mark.svg, in a square frame with the
+       same padding as favicon-32.png. Ink on light browser chrome, paper-coloured
+       on dark, so the tab icon stays visible in both themes. -->
+  <style>
+    g { fill: none; stroke: #1a1a1a; stroke-width: 1.9; }
+    @media (prefers-color-scheme: dark) { g { stroke: #f4f4f2; } }
+  </style>
+  <g transform="translate(-22.672555,-156.53468) matrix(-1.2428092,0,0,1.2428092,162.1798,93.963944)">
+    <path d="M 94.916103,72.431058 94.738421,50.353864"/>
+    <path d="m 95.247826,67.057095 5.116084,2.489564"/>
+    <path d="m 95.095252,61.995429 10.906998,4.632582"/>
+    <path d="m 94.987573,56.798176 16.909797,6.793893"/>
+  </g>
+</svg>

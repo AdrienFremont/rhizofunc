@@ -1,0 +1,67 @@
+name: Compound classification request
+description: Ask for a metabolite to be assessed for rhizosphere function
+title: "Compound request"
+labels: ["compound-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the request. Fields below are normally prefilled by the
+        [atlas search page](../../) after it resolves your compound against PubChem —
+        if you got here that way, just press **Submit**.
+
+        Requests are run in batches against the full classification pipeline. Add a 👍
+        to a request to raise its priority. You will be notified on this issue when the
+        compound lands in the atlas.
+
+  - type: input
+    id: compound_name
+    attributes:
+      label: Compound name
+      description: PubChem's preferred name, if known.
+      placeholder: Coumarin
+    validations:
+      required: true
+
+  - type: input
+    id: cid
+    attributes:
+      label: PubChem CID
+      description: Required — it is how the pipeline resolves synonyms for literature search.
+      placeholder: "323"
+    validations:
+      required: true
+
+  - type: input
+    id: formula
+    attributes:
+      label: Molecular formula
+      placeholder: C9H6O2
+    validations:
+      required: false
+
+  - type: input
+    id: inchikey
+    attributes:
+      label: InChIKey
+      placeholder: ZYGHJZDHTFUPRJ-UHFFFAOYSA-N
+    validations:
+      required: false
+
+  - type: input
+    id: smiles
+    attributes:
+      label: SMILES
+      placeholder: C1=CC=C2C(=C1)C=CC(=O)O2
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context (optional)
+      description: >
+        Anything that would help — the plant or system you found it in, a paper
+        suggesting a rhizosphere role, or why you expect it to matter.
+    validations:
+      required: false
