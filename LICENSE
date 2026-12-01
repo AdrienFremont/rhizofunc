@@ -1,5 +1,9 @@
-This license applies to the software in this repository. Data files under
-site/data/ are licensed separately under CC BY 4.0; see LICENSE-DATA.
+This license applies to the software in this repository. It does not cover
+the RhizoFunc name, logo, wordmark or favicons (site/logo-mark.svg,
+site/logo-mark.png, site/logo-wordmark.png, site/favicon.svg,
+site/favicon-32.png, site/favicon-180.png), which are (c) 2026 The Regents of
+the University of California, all rights reserved. Data files under site/data/
+are licensed separately under CC BY 4.0; see LICENSE-DATA.
 
 MIT License
 

@@ -139,6 +139,14 @@ Cited publications are not covered by either license: they remain under their
 publishers' terms and are only linked by DOI/PMID. PubChem identifiers and
 structure images fetched at runtime are subject to NCBI's data usage policies.
 
+### Name and logo
+
+The RhizoFunc name, logo, wordmark and favicons are not covered by either
+license: they are (c) 2026 The Regents of the University of California, all
+rights reserved. You may refer to RhizoFunc by name, for example when citing
+it, but please ask before using the logo or presenting other work under the
+RhizoFunc name.
+
 ## Funding
 
 This tool was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.

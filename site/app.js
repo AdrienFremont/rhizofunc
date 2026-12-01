@@ -922,6 +922,8 @@ function renderAbout() {
       see <a href="https://github.com/${esc(CONFIG.repo)}/blob/main/LICENSE-DATA" target="_blank" rel="noopener">LICENSE-DATA</a>.</p>
       <p>To reuse the data, attribute it as: <em>RhizoFunc Atlas, (c) 2026 The Regents of the
       University of California, licensed under CC BY 4.0.</em></p>
+      <p>The RhizoFunc name and logo are not covered by either license: they are
+      © 2026 The Regents of the University of California, all rights reserved.</p>
       <p>Cited publications are not covered by either license: they remain under their
       publishers' terms and are linked by DOI or PMID only. Compound identifiers and
       structure images are fetched from PubChem (NCBI) and are subject to NCBI's data
