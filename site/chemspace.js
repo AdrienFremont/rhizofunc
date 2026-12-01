@@ -29,7 +29,7 @@
     communities: "Communities", pca: "PCA",
   };
   // Keys are the categorical fields of the payload, plus "triage" (continuous).
-  // No "dataset" mode: v1 holds one dataset, so it would paint every point alike.
+  // No "dataset" mode: v1.0-beta holds one dataset, so it would paint every point alike.
   const COLOR_MODES = [
     ["pathway", "Pathway", "NPClassifier pathway"],
     ["function", "Function", "Confident function (High or Medium), level 1"],

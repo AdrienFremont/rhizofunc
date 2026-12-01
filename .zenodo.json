@@ -1,0 +1,23 @@
+{
+  "title": "RhizoFunc v1.0-beta: an atlas for exploring the functional diversity of rhizosphere metabolites",
+  "version": "v1.0-beta",
+  "upload_type": "dataset",
+  "creators": [
+    { "name": "Frémont, Adrien", "affiliation": "Lawrence Berkeley National Laboratory" },
+    { "name": "Zhalnina, Kateryna", "affiliation": "Lawrence Berkeley National Laboratory" }
+  ],
+  "description": "<p>RhizoFunc is a searchable atlas of rhizosphere metabolites and their documented ecological functions.</p><p>Release v1.0-beta covers the root-exudate metabolome of eight cover crops (dataset 2023_HYCV, LC-MS/MS in reversed-phase positive and HILIC negative modes): 1,771 compounds, each assessed by a retrieval-augmented language model against a 7-class, 36-category functional taxonomy (v4), with the literature it cited (2,419 papers) and a short finding per reference, restated in the model's own words. 436 compounds have an assigned function. Assignments are hypotheses to be checked against the references.</p><p>This early release accompanies the study that produced the 2023_HYCV data. A rebuilt RhizoFunc will follow as v2.0, with its own paper.</p><p>The archive holds the static website and its data. Browse it at <a href=\"https://rhizofunc.org\">https://rhizofunc.org</a>.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "rhizosphere",
+    "root exudates",
+    "metabolomics",
+    "functional annotation",
+    "plant-microbe interactions",
+    "LC-MS/MS",
+    "cover crops"
+  ],
+  "notes": "Code is licensed under the MIT License (LICENSE); data under site/data/ under CC BY 4.0 (LICENSE-DATA). (c) 2026 The Regents of the University of California. Cited publications remain under their publishers' terms. This study was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.",
+  "language": "eng",
+  "access_right": "open"
+}

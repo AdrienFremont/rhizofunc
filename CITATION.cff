@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use RhizoFunc, please cite it as below."
+type: dataset
+title: "RhizoFunc v1.0-beta: an atlas for exploring the functional diversity of rhizosphere metabolites"
+version: v1.0-beta
+date-released: 2026-12-01
+authors:
+  - family-names: Frémont
+    given-names: Adrien
+    affiliation: Lawrence Berkeley National Laboratory
+  - family-names: Zhalnina
+    given-names: Kateryna
+    affiliation: Lawrence Berkeley National Laboratory
+license: CC-BY-4.0
+url: "https://rhizofunc.org"
+repository-code: "https://github.com/AdrienFremont/rhizofunc"
+abstract: >-
+  RhizoFunc is a searchable atlas of rhizosphere metabolites and their
+  documented ecological functions. Release v1.0-beta covers the root-exudate
+  metabolome of eight cover crops (dataset 2023_HYCV, LC-MS/MS in reversed-phase
+  positive and HILIC negative modes): 1,771 compounds, each assessed by a
+  retrieval-augmented language model against a 7-class, 36-category functional
+  taxonomy (v4), with the literature it cited and a short finding per
+  reference. 436 compounds have an assigned function; assignments are
+  hypotheses to be checked against the references. This early release
+  accompanies the study that produced the 2023_HYCV data; a rebuilt RhizoFunc
+  will follow as v2.0. Code is licensed under MIT (LICENSE); data under
+  site/data/ under CC BY 4.0 (LICENSE-DATA).
+keywords:
+  - rhizosphere
+  - root exudates
+  - metabolomics
+  - functional annotation
+  - plant-microbe interactions
+  - LC-MS/MS
+  - cover crops

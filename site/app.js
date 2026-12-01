@@ -19,7 +19,7 @@ const MAX_RESULTS = 40;
 
 // Fixed order matches the `d` (detected_in) index field in data/index.json,
 // which build_atlas.py's species_order() numbers: each registered dataset's
-// species in registry order. v1 registers 2023_HYCV alone, so this is its eight
+// species in registry order. v1.0-beta registers 2023_HYCV alone, so this is its eight
 // cover crops, in the order data/projects.yaml lists them. Closed 8-value
 // vocabulary, hardcoded here the same way site/batch.js hardcodes L1_COLORS
 // rather than deriving it from a data file.
@@ -850,6 +850,9 @@ function renderAbout() {
       citing the evidence it used.</p>
 
       <h2>What is in this release</h2>
+      ${state.meta.release ? `<p>RhizoFunc ${esc(state.meta.release)} is an early release that accompanies
+      the study that produced the 2023_HYCV dataset. A rebuilt version will follow with
+      its own paper.</p>` : ""}
       <table>
         ${state.meta.release ? `<tr><th>Release</th><td>${esc(state.meta.release)}</td></tr>` : ""}
         <tr><th>Compounds assessed</th><td>${num(state.meta.n_compounds)}</td></tr>

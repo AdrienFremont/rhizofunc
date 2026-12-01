@@ -15,8 +15,10 @@ offline and published here as data.
 
 ## What is in this release
 
-**v1** — the first and final release: the root-exudate metabolome of eight cover
+**v1.0-beta** — an early release: the root-exudate metabolome of eight cover
 crops (dataset 2023_HYCV), every compound classified under functional taxonomy v4.
+It accompanies the study that produced the 2023_HYCV data. A rebuilt RhizoFunc
+will follow as v2.0, with its own paper.
 
 | | |
 |---|---|
@@ -120,8 +122,10 @@ Run it locally — starts a static server and opens it in your browser:
 
 ## Citing
 
-Please cite the underlying study and note the atlas release (v1) and build date,
-shown in the page footer and in `site/data/atlas_meta.json`.
+Please cite the underlying study and note the atlas release (v1.0-beta) and build
+date, shown in the page footer and in `site/data/atlas_meta.json`. GitHub's "Cite
+this repository" button gives the full reference (from `CITATION.cff`); a Zenodo
+DOI for this release will be added here once it is minted.
 
 ## License
 

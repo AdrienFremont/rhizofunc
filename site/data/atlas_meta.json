@@ -1,6 +1,6 @@
 {
- "release": "v1",
- "generated": "2026-11-30",
+ "release": "v1.0-beta",
+ "generated": "2026-12-01",
  "n_compounds": 1771,
  "n_with_function": 436,
  "n_assessed_no_function": 1335,
