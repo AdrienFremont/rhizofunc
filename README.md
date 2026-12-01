@@ -141,4 +141,4 @@ structure images fetched at runtime are subject to NCBI's data usage policies.
 
 ## Funding
 
-This study was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.
+This tool was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.

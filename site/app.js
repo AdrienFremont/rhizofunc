@@ -930,7 +930,7 @@ function renderAbout() {
       provided as is, without warranty of any kind.</p>
 
       <h2>Funding</h2>
-      <p>This study was financially supported by the Energy &amp; Biosciences Institute (EBI) through the EBI-Shell program.</p>
+      <p>This tool was financially supported by the Energy &amp; Biosciences Institute (EBI) through the EBI-Shell program.</p>
     </div>`;
   document.title = "About — RhizoFunc";
 }

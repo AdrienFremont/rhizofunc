@@ -17,7 +17,7 @@
     "LC-MS/MS",
     "cover crops"
   ],
-  "notes": "Code is licensed under the MIT License (LICENSE); data under site/data/ under CC BY 4.0 (LICENSE-DATA). (c) 2026 The Regents of the University of California. Cited publications remain under their publishers' terms. This study was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.",
+  "notes": "Code is licensed under the MIT License (LICENSE); data under site/data/ under CC BY 4.0 (LICENSE-DATA). (c) 2026 The Regents of the University of California. Cited publications remain under their publishers' terms. This tool was financially supported by the Energy & Biosciences Institute (EBI) through the EBI-Shell program.",
   "language": "eng",
   "access_right": "open"
 }
