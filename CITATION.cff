@@ -15,10 +15,10 @@ date-released: 2026-12-01
 authors:
   - family-names: Frémont
     given-names: Adrien
-    affiliation: Lawrence Berkeley National Laboratory
+    affiliation: "Environmental Genomics and Systems Biology Division, Lawrence Berkeley National Laboratory, Berkeley, CA 94720"
   - family-names: Zhalnina
     given-names: Kateryna
-    affiliation: Lawrence Berkeley National Laboratory
+    affiliation: "Environmental Genomics and Systems Biology Division, Lawrence Berkeley National Laboratory, Berkeley, CA 94720"
 license: CC-BY-4.0
 url: "https://rhizofunc.org"
 repository-code: "https://github.com/AdrienFremont/rhizofunc"
