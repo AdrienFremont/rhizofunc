@@ -12,6 +12,8 @@ const CONFIG = {
   repo: "AdrienFremont/rhizofunc",
   issueTemplate: "compound-request.yml",
   issueLabel: "compound-request",
+  // Zenodo DOI of this release, shown in About / Citing.
+  doi: "10.5281/zenodo.24730061",
 };
 
 const PUBCHEM = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound";
@@ -909,8 +911,9 @@ function renderAbout() {
       full pipeline.</p>
 
       <h2>Citing</h2>
-      <p>Please cite the underlying study and note the atlas release
-      (${state.meta.release ? `${esc(state.meta.release)}, ` : ""}built ${esc(state.meta.generated)}). Code and data:
+      <p>Please cite the underlying study and this release
+      (${state.meta.release ? `${esc(state.meta.release)}, ` : ""}built ${esc(state.meta.generated)}), archived on Zenodo:
+      <a href="https://doi.org/${esc(CONFIG.doi)}" target="_blank" rel="noopener">doi:${esc(CONFIG.doi)}</a>. Code and data:
       <a href="https://github.com/${esc(CONFIG.repo)}" target="_blank" rel="noopener">github.com/${esc(CONFIG.repo)}</a>.</p>
 
       <h2>License and reuse</h2>

@@ -2,6 +2,8 @@
 
 **https://rhizofunc.org/**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24730061.svg)](https://doi.org/10.5281/zenodo.24730061)
+
 A searchable atlas of rhizosphere metabolites and their documented ecological
 function, with the literature evidence behind every call.
 
@@ -122,10 +124,15 @@ Run it locally — starts a static server and opens it in your browser:
 
 ## Citing
 
-Please cite the underlying study and note the atlas release (v1.0-beta) and build
-date, shown in the page footer and in `site/data/atlas_meta.json`. GitHub's "Cite
-this repository" button gives the full reference (from `CITATION.cff`); a Zenodo
-DOI for this release will be added here once it is minted.
+Please cite the underlying study and this release, archived on Zenodo:
+
+> Frémont, A., & Zhalnina, K. (2026). *RhizoFunc v1.0-beta: an atlas for
+> exploring the functional diversity of rhizosphere metabolites* (Version
+> v1.0-beta) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24730061
+
+That DOI identifies v1.0-beta exactly. To refer to RhizoFunc in general, whatever
+the latest version, use https://doi.org/10.5281/zenodo.24730060. GitHub's "Cite this
+repository" button gives the same reference (from `CITATION.cff`).
 
 ## License
 

@@ -3,6 +3,14 @@ message: "If you use RhizoFunc, please cite it as below."
 type: dataset
 title: "RhizoFunc v1.0-beta: an atlas for exploring the functional diversity of rhizosphere metabolites"
 version: v1.0-beta
+doi: 10.5281/zenodo.24730061
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24730061
+    description: "This release (v1.0-beta), archived on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24730060
+    description: "All versions of RhizoFunc (resolves to the latest)"
 date-released: 2026-12-01
 authors:
   - family-names: Frémont
